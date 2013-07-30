@@ -21,5 +21,6 @@ We recommend that you check out this and alter it to suit your database.
 
    _"Yes, they'd like you to fill it in as you go."_
 
-                               _"Blackadder, series 2"_
+   _Blackadder, series 2_
 
+It's a wiki; content welcome.
