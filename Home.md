@@ -1,6 +1,11 @@
 ## Welcome to the iss wiki!
 ISS is a collection of scripts for building hidden Markov models (HMMs), multi-layer perceptrons (MLPs) and the like for speech processing.
 
+### Contents
+
+* [Databases](https://github.com/idiap/iss/wiki/Database)
+* [Anatomy of a script](https://github.com/idiap/iss/wiki/Anatomy-of-an-ISS-script)
+
 ## Configuration
 There are typically no command line arguments.  Rather, there is a single top level configuration file, `Config.sh`, into which you put environment variables, and a single working configuration file `bin/config.sh`, that converts these environment variables into shell variables.
 
