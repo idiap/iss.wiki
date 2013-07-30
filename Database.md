@@ -84,6 +84,7 @@ Note that there is no need for the word boundary tokens `<s>` and `</s>`.  These
 
 Dictionaries have to be prepared before running the main training, but
 there are scripts to help.  There are two dictionaries:
+
 1. `$flatDict`, which looks like this:
 ```
 <s>  [] sil
@@ -92,6 +93,7 @@ there are scripts to help.  There are two dictionaries:
 ```
 That is, no silence after words, but including the sentence start and
 end tokens.
+
 2. `$mainDict`, which is like this:
 ```
 <s>  [] sil
