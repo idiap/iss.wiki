@@ -2,7 +2,7 @@
 ISS is a collection of scripts for building hidden Markov models (HMMs), multi-layer perceptrons (MLPs) and the like for speech processing.
 
 ## Configuration
-There are typically no command line arguments.  Rather, there is a single top level configuration file, `Config.sh`, into which you put environent variables, and a single working configuration file `bin/config.sh`, that converts these environment variables into shell variables.
+There are typically no command line arguments.  Rather, there is a single top level configuration file, `Config.sh`, into which you put environment variables, and a single working configuration file `bin/config.sh`, that converts these environment variables into shell variables.
 
 ## Language
 ISS is basically written in [`zsh`](http://www.zsh.org/), which is a Bourne-like shell similar to `bash` or `ksh`.  Its main advantage is that it handles arrays like `csh`.  Other parts of ISS are written in
@@ -12,3 +12,14 @@ ISS is basically written in [`zsh`](http://www.zsh.org/), which is a Bourne-like
 There is an exemplar called [`iss-wsj`](https://github.com/idiap/iss-wsj) using the WSJ databases in github.  This will train and test WSJ systems using both si-84 and si-284 training sets, and November '92 (si-et-05) and November '93 (h2-p0) test sets.
 
 We recommend that you check out this and alter it to suit your database.
+
+## Further reading
+
+   _"Lord Blackadder. Our foremost cartographers have given us a map of the area you'll be traversing."_
+
+   _"But it's blank!"_
+
+   _"Yes, they'd like you to fill it in as you go."_
+
+                               _"Blackadder, series 2"_
+
