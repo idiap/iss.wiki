@@ -3,6 +3,7 @@ ISS is a collection of scripts for building hidden Markov models (HMMs), multi-l
 
 ### Contents
 
+* [Naming conventions](https://github.com/idiap/iss/wiki/Some-naming-conventions)
 * [Databases](https://github.com/idiap/iss/wiki/Database)
 * [Anatomy of a script](https://github.com/idiap/iss/wiki/Anatomy-of-an-ISS-script)
 
