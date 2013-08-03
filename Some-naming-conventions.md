@@ -1,5 +1,3 @@
-## Some naming conventions
-
 In writing ISS I tried to stick to these conventions.  Of course, much
 of it is subjective.
 
