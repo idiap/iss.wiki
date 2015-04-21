@@ -1,4 +1,4 @@
-## Welcome to the iss wiki!a
+## Welcome to the iss wiki!
 ISS is a collection of scripts for building hidden Markov models (HMMs), multi-layer perceptrons (MLPs) and the like for speech processing.
 
 ### Contents
